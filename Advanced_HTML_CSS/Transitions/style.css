@@ -1,0 +1,20 @@
+button {
+    background-color: white;
+    border: solid 1px black;
+    color: black;
+    border-radius: 5px;
+    width: 200px;
+    padding: 5px;
+    cursor: pointer;
+    transition-property: background-color, color;
+    transition-duration: 1s;
+    transition-timing-function: ease-out;
+    transition-delay: 0.25s;
+    
+
+}
+
+button:hover {
+    background: black;
+    color: white;
+}

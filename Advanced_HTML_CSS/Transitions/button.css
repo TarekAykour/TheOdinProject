@@ -1,0 +1,27 @@
+div {
+    width: 50%;
+    margin: auto;
+    justify-content: center;
+}
+
+
+button {
+    padding: 5px;
+    width: 200px;
+    border: none;
+    background: #2b75ff;
+    border-radius: 5px;
+    font-family: montserrat;
+    color: white;
+    font-size: 24px;
+    transform: scale(1);
+    transition-property: transform;
+    transition-duration: .3s;
+
+
+    
+}
+
+button:hover {
+    transform: scale(1.2);
+}

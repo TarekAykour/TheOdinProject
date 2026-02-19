@@ -1,0 +1,116 @@
+
+
+.messageBoard {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #159bee;
+  width: 50%;
+  margin: auto;
+  margin-top: 25px;
+  border-radius: 5px;
+  box-shadow: 1px 1px 5px rgb(221, 221, 221);
+}
+
+.notifications {
+  position: relative;
+  
+}
+
+svg {
+  font-size: 24px;
+  border: solid 1px white;
+  border-radius: 5px;
+  padding: 5px;
+  margin: 2px;
+  transform: scale(1);
+  transition: transform 300ms;
+  color: white;
+}
+
+svg:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: transform 300ms;
+}
+
+.close {
+  color: white;
+  background: red;
+}
+
+.notifications span {
+  width: 25px;
+  height: 25px;
+  color: white;
+  background: red;
+  border-radius: 50%;
+  position: absolute;
+  text-align: center;
+  line-height: 25px;
+  left: 55%;
+  bottom: 50%;
+  
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1px;
+  font-family: Segoe;
+ 
+}
+
+.middle-bar {
+  display: flex;
+  background: rgb(206, 207, 193);
+}
+
+.middle-bar p {
+  margin: 5px;
+}
+
+.middle-bar p:hover {
+  text-decoration: underline;
+}
+
+.messages {
+  background: white;
+  overflow-y: scroll;
+  max-height: 500px;
+}
+
+.msg {
+  padding: 5px;
+  width: 200px;
+  border-radius: 5px;
+  max-width: 500px;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  
+}
+.message-container {
+  display: flex;
+  justify-content: space-between;
+ 
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr .1fr;
+}
+
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+form input {
+  padding: 5px;
+}
+
+form button:hover {cursor: pointer;}

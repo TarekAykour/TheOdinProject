@@ -1,0 +1,109 @@
+[
+    
+    {
+    "id": 1,
+    "name": "Astrotravel",
+    "description": "Introducing Astrotravel, the ultimate travel companion app for all your cosmic adventures! Planetary Voyages: Explore the cosmos with departure and destination planets, futuristic spacecraft, and precise travel calculations. Celestial Information Hub: Dive into our solar system, explore planets, and uncover fascinating facts. Stunning Visuals: Enjoy breathtaking animations of planets and the radiant sun. User-Friendly Interface: Accessible for all ages, from novice to expert. Educational and Inspiring: Learn about planets and the universe.",
+    "technologies": ["Flask (backend)", "HTML (frontend)","Javascript (frontend)", "CSS ( frontend)", "Heroku (Deployment)", "Git (version control)"],
+    "images": [
+        "astrotravel/home.png",
+        "astrotravel/travel.png",
+        "astrotravel/solar.png",
+        "astrotravel/planetinfo.png",
+        "astrotravel/home.png"
+    ],
+    "link": "https://astrotravel.onrender.com/",
+    "github": "https://github.com/TarekAykour/Astrotravel"
+},
+
+{
+    "id": 2,
+    "name": "Payfriend",
+    "description": "Payfriend: Your Inspired Banking App. Experience the best of banking, inspired by PayPal and leading financial apps. Transfer funds, request payments, grow your savings, and personalize your profile with ease.",
+    "technologies": ["Django (backend)","React (frontend)","Bootstrap(styling)","SQL (Database)","AWS(hosting the App)", "Azure(hosting the SQL Database)"],
+    "images": [
+        "bankapp/bankapp-register.png",
+        "bankapp/bankapp-home.png",
+        "bankapp/bankapp-transfer.png",
+        "bankapp/bankapp-transactions.png",
+        "bankapp/bankapp-profile.png"
+    ],
+    "link": "https://payfriend.pythonanywhere.com",
+    "github": "https://github.com/TarekAykour/Bank"
+},
+
+{
+    "id": 3,
+    "name": "Commerce",
+    "description": "Commerce: Your Ultimate E-commerce Webapp. Welcome to Commerce, a feature-packed e-commerce platform inspired by leading online marketplaces. List your second-hand products, enable bidding, and enjoy these key features: account creation, login, product listing, category filtering, listing closure, watchlist management, and more!",
+    "technologies": ["Django (backend)", "Bootstrap(frontend)", "HTML (frontend)", "Javascript (frontend)", "CSS (frontend)", "SQLITE3 (Database)"],
+    "images": [
+        "commerce/listing.png",
+        "commerce/listings.png",
+        "commerce/categories.png",
+        "commerce/comment.png",
+        "commerce/watchlist.png",
+        "commerce/create_listing.png"
+    ],
+    "link": "https://eydiue33.pythonanywhere.com/",
+    "github": "https://github.com/TarekAykour/commerce"
+
+},
+
+{
+    "id": 4,
+    "name": "Network",
+    "description": "Network is a small Twitter replica, where you can add,like and edit posts. You can also follow the users. I made this project during CS50W.  ",
+    "technologies": ["Django (backend)", "HTML (frontend)", "CSS (frontend)", "Javascript (frontend)", "SQLITE3 (Database)"],
+    "images": [
+        "network/all-posts.png",
+        "network/login.png",
+        "network/nav.png",
+        "network/followers.png",
+        "network/post-edit.png"
+        
+    ],
+    "link": "https://web-production-94f7.up.railway.app/",
+    "github": "https://github.com/TarekAykour/Network"
+},
+
+{
+    "id": 5,
+    "name": "Zflix",
+    "description": "Explore Zflix, your IMDb-inspired movie hub. Discover the latest, most popular, and top-rated films on the homepage, search for movies using the search bar, and curate your personal watchlist.",
+    "technologies": ["React (frontend)", "HTML (frontend)", "CSS3 (frontend)"],
+    "images": [
+        "movie/header.png",
+        "movie/moviepage.png",
+        "movie/searchmenu.png",
+        "movie/toprated.png",
+        "movie/watchlist.png"
+        
+    ],
+    "link": "https://z-flix.netlify.app",
+    "github": "https://github.com/TarekAykour/Movieapp"
+    
+},
+
+{
+    "id": 6,
+    "name": "sockY",
+    "description": "SockY is an online chatapp where you can add users and chat with them. The app also offers chat groups, chat settings to costumize your chat, profile costumization and encryption. (Might take up to 30 seconds to load due to free tier on render.app)",
+    "technologies": ["Django" ,"Django channels", "Redis (chat server)" ,"React (frontend)", "HTML (frontend)", "CSS3 (frontend)"],
+    "images": [
+        "chatapp/Login.png",
+        "chatapp/home.png",
+        "chatapp/profile.png",
+        "chatapp/chat.png",
+        "chatapp/friends.png"
+    ],
+    "link": "https://chatapp-jgrw.onrender.com",
+    "github": "https://github.com/TarekAykour/chatapp"
+
+}
+
+
+
+
+
+]

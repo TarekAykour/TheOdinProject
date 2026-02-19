@@ -1,0 +1,1045 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* BODY STYLING */
+body {
+  margin: 0;
+  font-family: Raleway;
+  background: black;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+/* Remove 'overflow: hidden;' from 'body' to enable scrolling */
+/* Add 'overflow: hidden;' to 'html' to hide default scrollbars */
+html {
+ scroll-behavior: smooth;
+}
+
+.page {
+  scroll-behavior: smooth;
+}
+
+
+
+
+/* Home page */
+
+#home {
+  background: black;
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  background-image: url('../src/images/sun_milkyway_background.png');
+  background-size: cover;
+  
+ 
+}
+
+.home {
+  width: 100%;
+  height: 100%;
+}
+
+
+.planets {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%,-50%);
+  /* z-index: -1; */
+}
+
+.mercury {
+  position: absolute;
+  width: 100px;
+  top: 25%;
+  left: 27%;
+  filter: brightness(75%);
+  animation-name:slideMercury, planet ;
+  animation-duration: 1s,3s;
+  animation-iteration-count: 1 , infinite;
+  animation-direction: alternate;
+  z-index: -2;
+}
+
+@keyframes slideMercury {
+  0% {
+      top: -100%;
+  }
+  100% {
+      top: 25%;
+  }
+}
+
+.venus {
+  position: absolute;
+  width: 200px;
+  top: 25%;
+  left: 30%;
+  animation-name: slideVenus,planet;
+  animation-duration: 1s,3s;
+  animation-iteration-count: 1 , infinite;
+  animation-direction: alternate;
+  z-index: -1;
+}
+@keyframes slideVenus {
+  0% {
+      top: -100%;
+  }
+  100% {
+      top: 25%;
+  }
+}
+
+.earth {
+  position: absolute;
+  width: 400px;
+  left: 35%;
+  top: 25%;
+  animation-name: slideEarth, planet ;
+  animation-duration: 1s,3s;
+  animation-iteration-count: 1 , infinite;
+  animation-direction: alternate;
+  z-index: 4;
+  z-index: 2;
+}
+
+@keyframes slideEarth {
+  0% {
+      top: -100%;
+  }
+  100% {
+      top: 25%;
+  }
+}
+
+
+
+
+
+.mars {
+  position: absolute;
+  left: 50%;
+  top: 25%;
+  animation-name: slideMars, planet;
+  animation-duration: 1s,3s;
+  animation-iteration-count: 1 , infinite;
+  animation-direction: alternate;
+  z-index: 4;
+  
+}
+
+/* Planet animations */
+
+@keyframes slideMars {
+  0% {
+      top: -100%;
+      
+  }
+  100% {
+      top: 25%;
+      
+  }
+}
+
+
+
+
+.home-title {
+  position: absolute;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: left;
+  margin: 25px;
+  line-height: 100px;
+  width: 50%;
+  animation: titleAnimation 300ms; 
+  
+}
+
+@keyframes titleAnimation {
+  from{
+    left: -100%;
+  }
+  to{
+    left: 0%;
+  }
+}
+
+
+.home-title a {
+  width: 200px;
+  border-radius: 5px;
+  border: none;
+  text-decoration: none;
+  padding: 10px;
+}
+
+.home-title .portfolio-btn {
+  background: black;
+  color: white;
+  width: 200px;
+  border-radius: 5px;
+  border: none;
+  text-decoration: none;
+  padding: 10px;
+  
+}
+
+.about-btn {
+  background: white;
+  color: black;
+  width: 200px;
+  margin: 5px;
+}
+
+.home-title .portfolio-btn:hover {
+  text-decoration: underline;
+}
+
+.about-btn:hover {
+  text-decoration: underline;
+}
+
+
+.title h2 {
+  font-weight: 800;
+  width: 100%;
+  font-size: 64px;
+}
+.title .web-dev {
+  position: relative;
+  z-index: 2;
+}
+
+
+
+
+
+
+/* NAV STYLING */
+
+nav ul {
+  position: fixed;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border-radius: 25px;
+  background: black;
+  padding: 15px;
+  margin: 25px;
+  color: white;
+  list-style: none;
+  z-index: 4;
+  width: 400px;
+  box-shadow: 0px;
+  transition: border-radius 300ms, width 300ms, box-shadow 300ms;
+}
+
+.sticky {
+  position: fixed;
+  margin: 0;
+  border-radius: 0px;
+  width: 100%;
+  transition: width 300ms ease;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  box-shadow: 1px 1px 5px black;
+  transition: border-radius 300ms, width 300ms, box-shadow 300ms;
+}
+
+
+
+
+
+
+nav ul a {
+  color: white;
+  text-decoration: none;
+  margin: 15px;
+}
+
+nav ul a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+/* ABOUT page */
+
+#about {
+  color: black;
+  background: white;
+  height: 75vh;
+  z-index: -1;
+  
+}
+
+.about-page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 75%;
+  margin: auto;
+}
+
+
+
+.about-page .info p {
+  width: 600px;
+}
+
+.about-header {
+  margin-bottom: 25px;
+  font-size: 24px;
+  
+}
+
+.about-header .underline {
+  width: 25%;
+  height: 15px;
+  background: black;
+}
+
+.about, 
+.skills {
+  margin-top: 50px;
+  font-size: 24px;
+}
+
+.about,
+.info {
+  margin-top: 50px;
+  
+}
+
+.info-hidden {
+  transform: translateX(-100%);
+  opacity: 0;
+  transition: all .5s ease-out;
+}
+
+.show-info {
+  transform: translateX(0%);
+  opacity: 1;
+}
+
+
+/* SKILLS */
+.skill-block {
+  display: grid;
+  grid-template-rows: 1fr .5fr;
+  font-size: 18px;
+  margin: 25px;
+}
+
+.top-skills {
+  display: flex;
+  flex-direction: row;
+  border-bottom: solid 1px rgb(179, 179, 179);
+}
+
+.bottom-container {
+  display: flex;
+  margin-left: -25px;
+}
+
+.frontend {
+  border-right: solid 1px rgb(179, 179, 179);
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  margin: 5px;
+}
+
+.icon {
+  margin-right: 10px;
+  margin-bottom: 0px;
+  margin: 25px;
+}
+
+
+
+.backend {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  flex-wrap: wrap;
+  margin: 5px;
+}
+
+.design {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin: -5px;
+  border-right: solid 1px #8888;
+  flex-wrap: wrap;
+  
+}
+
+.other {
+  display: flex;
+}
+
+ .skills .underline {
+  width: 25%;
+  height: 15px;
+  background: black;
+}
+
+.skill-block h2 {
+  font-weight: 300;
+  text-align: center;
+  margin: 5px;
+}
+
+.hidden-skills {
+  transform: scale(0);
+  transition: all 500ms;
+  transition-delay:200ms ;
+}
+
+.show-skills {
+  transform: scale(1);
+}
+
+
+
+
+/* PORTFOLIO page */
+
+
+#portfolio {
+  min-height: 150vh;
+  background: url('./images/stars_milkyway.jpg');
+  background-size: cover;
+  background-position: center;
+
+}
+
+.switch-portfolio {
+  position: relative;
+  left: 50%;
+  width: 50%;
+  
+}
+
+.switch-portfolio button {
+  padding: 5px;
+  width: 200px;
+  margin: 5px;
+
+}
+
+
+.web-dev-active { }
+
+.web-dev-inactive {}
+
+
+.portfolio-page section {
+  position: relative;
+  width: 100%; 
+  height: 75%;
+  z-index: 2;
+  
+}
+
+.portfolio-header {
+  margin: 5px;
+  font-size: 36px;
+  position: relative;
+  margin-bottom: 125px;
+  margin-left: 25px;
+}
+
+.portfolio-header .underline {
+  width: 15%;
+  height: 10px;
+  background: white;
+}
+
+
+.portfolios {
+  margin: 15px;
+  height: auto;
+  width: 75%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+
+
+/* project */
+.project {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  margin-left: 25px;
+  margin-bottom: 250px;
+  border: none;
+  transform: scale(1);
+  transition: transform  300ms;
+
+
+}
+
+.project:hover {
+  transform: scale(1.02);
+  transition: transform 300ms ease-in;
+}
+
+.project-head {
+  margin-bottom: 25px;
+}
+
+.project-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.image-container {
+  position: relative;
+}
+
+.project-image {
+  max-width: 500px;
+  max-height:400px ;
+  width: 500px;
+  height: 400px;
+  position: absolute;
+  box-shadow: 1px 1px 5px black;
+ 
+}
+
+.image-background {
+  max-width: 500px;
+  width: 500px;
+  height: 400px;
+  background: #ffffff;
+  position: absolute;
+  z-index: -1;
+  left: 2%;
+  top: -5%;
+  
+}
+
+
+.project .summary {
+  margin-bottom: 25px;
+}
+.project-body h3 {
+  font-size: 32px;
+}
+
+.project .links {
+  display: flex;
+  margin-top: 25px;
+  
+}
+
+.project .links a {
+  width: 100px;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin: 5px;
+}
+
+.project .links a:hover {
+  text-decoration: underline;
+}
+
+.project .links .github {
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+.project .links .live {
+  background: white;
+  color: black;
+  text-align: center;
+}
+
+
+
+
+.hidden-project {
+    transform: translate(-100%);
+    opacity: 0;
+    transition: all .5s ease-in-out;
+  }
+
+ 
+
+.show-project {
+  opacity: 1;
+  transform: translateX(0%);
+}
+
+
+
+
+
+/* contact */
+#contact {
+  height: 75vh;
+  background: white;
+  color: black;
+}
+
+.contact h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 48px;
+}
+
+.contact-page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 8rem;
+  width: 75%;
+  margin: auto;
+}
+
+.contact-page form {
+  
+}
+.contact-page input {
+  width: 100%;
+  padding: 5px;
+}
+
+.contact-page .input-group {
+  margin-bottom: 5px;
+}
+
+.contact-page textarea {
+  width: 100%;
+  resize: none;
+}
+
+.contact-page button {
+  font-family: raleway;
+  padding: 10px;
+  width: 100%;
+  border: solid 1px black;
+  background: none;
+  margin-top: 25px;
+  color: black;
+  transition: background 300ms, color 300ms;
+}
+
+
+.contact-page button:hover {
+  background: black;
+  color: white;
+  transition: background 300ms, color 300ms;
+}
+
+.resume-container {
+  display: flex;
+  flex-direction: column;
+  box-shadow: 1px 1px 3px rgb(136, 136, 136);
+
+  justify-content: center;
+  align-items: center;
+}
+
+.resume-container .links  {
+  padding: 5px;
+  text-decoration: none;
+  margin-top: 25px;
+
+}
+
+.resume-container a {
+  text-decoration: none;
+  width: 200px;
+  text-align: center;
+  padding: 5px;
+  margin: 5px;
+
+}
+
+.resume-container .cv {
+    color: black;
+    border-radius: 5px;
+    border: solid 1px black;
+    width: 200px;
+}
+
+.resume-container .mail {
+  background: black;
+  border-radius: 5px;
+  color: white;
+
+}
+
+
+.resume-hidden {
+  transform: translateX(-100%);
+  opacity: 0;
+  transition: all 500ms;
+}
+
+.show-resume {
+  transform: translateX(0%);
+  opacity: 1;
+}
+
+.contact-hidden {
+  transform: translateY(-50%);
+  opacity: 0;
+  transition: all 500ms ease-out;
+}
+
+.show-contact {
+  transform: translateY(0%);
+  opacity: 1;
+}
+
+
+@keyframes planet {
+  from{
+    transform: translateX(0%);
+  }
+  to{
+    transform: translateX(5%);
+  }
+}
+
+
+
+/* Mobile and Tablet version */
+@media only screen and (max-width: 600px) {
+  * {
+    max-width: 100%;
+  }
+
+    /* NAVIGATION */
+    .site-nav {
+      display: flex;
+      flex-direction: row;
+      margin: 0px;
+      margin-top: 5px;
+      
+      border-radius: 25px;
+      position: fixed;
+      z-index: 4;
+      left: 50%;
+      transform: translateX(-50%);     
+    }
+
+
+
+
+    /* HOME */
+    #home {
+      width: 100%;
+    }
+
+    .title h2 {
+      font-size: 32px;
+      line-height: 35px;
+    }
+
+    .home-title {
+      width: 95%;
+    }
+
+    /* Home planets */
+    .planets {
+      top: 65%;
+      
+    }
+
+    .mercury {
+      width: 50px;
+    }
+
+    .venus {
+      width: 100px;
+    }
+
+    .earth {
+      width: 125px;
+      left: 40%;
+    }
+
+    .mars {
+      position: absolute;
+      width: 150px;
+      left: 55%;
+    }
+
+    /* ABOUT */
+    #about {
+      height: 100%;
+    }
+    .about-page {
+      display: flex;
+      flex-direction: column;
+    }
+    .skills {
+      width: 100%;
+    }
+    .skill-block {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .top-skills {
+      display: flex;
+      flex-direction: column;
+      border: none;
+    }
+    .bottom-container {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .frontend-container {
+      width: 50%;
+      margin: auto;
+    }
+
+    .frontend-container h2 {
+      text-align: center;
+    }
+
+    .frontend {
+      border: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      position: relative;
+    
+    }
+
+    .backend {
+      position: relative;
+      border: none;
+     
+    }
+
+    .backend-container {  
+      border: none;
+      width: 50%;
+      margin: auto;
+    }
+
+    .backend {
+     position: relative;
+     width: 100%;
+     left: -100%;
+     display: grid;
+     grid-template-columns: 1fr 1fr 1fr;
+     grid-template-rows: 1fr;
+    }
+
+    .design-container{
+      border: none;
+      width: 100%;
+      position: relative;
+      left: 0%;
+    }
+
+    .design-container h2{
+      text-align: center;
+      
+    }
+
+    .design {
+      border: none;
+      position: relative;
+      left: -5%;
+    }
+
+    .other-container {
+      width: 50%;
+    
+    }
+
+
+    /* PORTFOLIO SECTION */
+    .portfolios {
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+    }
+
+    .project {
+      margin-left: 0px;
+      display: flex;
+    }
+
+    .project-body {
+      display: grid;
+      grid-template-columns: 1fr;
+      grid-template-rows: 1fr 1fr;
+    }
+
+    .project-body .info {
+      margin-top: 0px;
+    }
+
+    .project h2 {
+      font-size: 20px;
+    }
+    
+    .project .project-head p {
+      font-size: 16px;
+    }
+
+    .project-image {
+      max-width: 300px;
+      max-height: 250px;
+    }
+
+    .image-background {
+      max-width: 320px;
+      max-height: 280px;
+      top: 0%;
+    }
+
+
+    #contact {
+      height: 100vh;
+    }
+
+    .contact-page {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+
+    .resume-container {
+      height: 200px;
+    }
+
+}
+
+/* TABLETS */
+@media only screen and (max-width: 1200px) and (min-width:650px) {
+  body,html {
+    overflow-x: hidden;
+  }
+  .home-title {
+    width: 100%;
+  }
+
+  .mercury {
+    width: 75px;
+  }
+
+  .venus {
+    width: 150px;
+  }
+
+  .earth {
+    width: 250px;
+  }
+
+  .mars {
+    width: 300px;
+  }
+
+  .sticky {
+    width: 100vw;
+  }
+
+  #about {
+    height: 200vh;
+  }
+  .about-page {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .top-skills {
+    display: flex;
+    flex-direction: column;
+    border: none;
+  }
+
+  .bottom-container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .frontend {
+    border: none;
+  }
+
+  .design {
+    border: none;
+  }
+
+  .other {
+    
+  }
+
+  .about-page .info p {
+    width: 95%;
+  }
+  /* portfolio */
+  .portfolio-page {
+
+  }
+
+  .project {
+    margin-left: 0px;
+  }
+  .project-image {
+    
+  }
+
+  .image-container {
+
+  }
+  
+  .project-body {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-gap: 6rem;
+  }
+  .project-body .info {
+   
+  }
+  #contact {
+    height: 150vh;
+  }
+  .contact-page {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+
+}
+
+
+/* SMALL MOBILES */
+@media only screen and (max-width: 500px) {
+  #contact {
+    height: 125vh;
+  }
+
+}
